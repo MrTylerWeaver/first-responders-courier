@@ -1,0 +1,19 @@
+﻿QUICK FIX: Add Background Image
+
+The CSS is already configured! You just need to download an image manually:
+
+EASIEST METHOD:
+1. Open this link in your browser: https://pixabay.com/photos/atlanta-skyline-atlanta-skyline-966267/
+2. Click the green "Free Download" button
+3. Select "1920x1280" size
+4. Save the file
+5. Rename it to: hero-bg.jpg
+6. Move it to: C:\Users\tweaver\first-responders-courier\
+7. Refresh your browser (Ctrl + F5)
+
+ALTERNATIVE IMAGES:
+- https://pixabay.com/photos/search/atlanta%20skyline/
+- https://unsplash.com/s/photos/atlanta-skyline
+- https://pexels.com/search/atlanta/
+
+The image will appear with a dark overlay behind the text automatically!

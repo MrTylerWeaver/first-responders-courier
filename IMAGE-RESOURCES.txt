@@ -1,0 +1,84 @@
+﻿# Adding Images and Icons to Your Website
+
+## Where to Get Free Medical/Courier Icons & Images
+
+### Icon Sites (Free, No Attribution Required):
+1. **Flaticon.com** - Search for:
+   - "medical courier"
+   - "ambulance"
+   - "delivery truck"
+   - "medical box"
+   - "syringe"
+   - "hospital"
+   
+2. **Icons8.com** - Free PNG icons:
+   - Medical icons
+   - Delivery icons
+   - Healthcare symbols
+
+3. **Freepik.com** - Free vectors and icons:
+   - Medical delivery
+   - Healthcare logistics
+   - Courier service
+
+4. **Noun Project** - Simple, clean icons:
+   - Medical transport
+   - Delivery service
+   - Healthcare
+
+### Photo Sites (Free Stock Photos):
+1. **Unsplash.com** - Search:
+   - "medical supplies"
+   - "ambulance"
+   - "hospital"
+   - "delivery"
+
+2. **Pexels.com** - Search:
+   - "medical equipment"
+   - "courier"
+   - "healthcare worker"
+
+3. **Pixabay.com** - Free images
+
+## Recommended Images for Each Page:
+
+### HOME PAGE (index.html):
+- Service card icons (already using emojis, can replace with PNG icons)
+- Add images folder: C:\Users\tweaver\first-responders-courier\images\
+
+### SERVICES PAGE:
+- medical-specimen.png (lab samples, test tubes)
+- hazmat-transport.png (hazmat symbol, safety)
+- medical-equipment.png (medical devices)
+- delivery-truck.png (courier vehicle)
+
+### ABOUT PAGE:
+- team-photo.jpg (professional courier photo)
+- certification-badge.png (certification symbols)
+- insurance-shield.png (insurance/protection icon)
+
+### CONTACT PAGE:
+- map-pin.png (location icon)
+- phone-icon.png (contact icon)
+- email-icon.png (email symbol)
+
+## How to Add Images:
+
+1. Create images folder:
+   C:\Users\tweaver\first-responders-courier\images\
+
+2. Download icons/images and save them there
+
+3. Icons are already set up in the CSS with emoji fallbacks
+
+4. To replace emoji with actual images, the HTML is ready - just add image files!
+
+## Image Specifications:
+- Icons: 80x80px to 200x200px PNG with transparent background
+- Photos: 800x600px or larger JPG
+- File size: Keep under 500KB each for fast loading
+
+## Current Setup:
+- Service cards use emoji icons (   etc.)
+- Certification section uses emoji (   )
+- These will automatically be replaced when you add image files

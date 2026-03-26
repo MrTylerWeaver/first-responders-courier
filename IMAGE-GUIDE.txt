@@ -1,0 +1,45 @@
+﻿# Adding Background Image to Hero Section
+
+The hero section is now configured to use a background image with a dark overlay.
+
+## Option 1: Free Stock Photos (Recommended)
+
+Visit these sites and download a free image:
+
+1. **Unsplash.com** - Search for:
+   - "atlanta skyline"
+   - "medical supplies"
+   - "ambulance"
+   - "healthcare professional"
+
+2. **Pexels.com** - Search for:
+   - "medical courier"
+   - "atlanta city"
+   - "medical equipment"
+
+3. **Pixabay.com** - Free images, no attribution required
+
+## Steps to Add Image:
+
+1. Download your chosen image
+2. Rename it to: hero-bg.jpg
+3. Save it in: C:\Users\tweaver\first-responders-courier\
+4. Refresh your browser to see the change
+
+## Image Tips:
+
+- Use landscape/wide images (1920x1080 or larger)
+- Choose images with good contrast
+- Medical/healthcare themes work best
+- Atlanta skyline at dusk/night looks professional
+
+## Alternative Images to Consider:
+
+- Medical van/courier vehicle
+- Hospital corridor
+- Medical lab equipment
+- Atlanta cityscape
+- Healthcare worker with supplies
+- Emergency medical services
+
+The dark overlay (85% opacity) ensures text remains readable over any image.
